@@ -2,7 +2,7 @@
 
 这个插件还在开发中，敬请期待。
 
-# API文档链接
+## API文档链接
 
 [Windows客户端4.5版本插件开发API文档](http://www.wiz.cn/plugin-api-document-45.html) 
 
@@ -10,6 +10,11 @@
 
 [有道笔记API文档](http://note.youdao.com/open/apidoc.html)
 
-# 为知插件
+## 为知插件
 
 [为知助手](https://url.wiz.cn/u/wiz_assistant)
+
+## 相关工具
+
+[Create GUIDs online](https://www.guidgen.com/)
+

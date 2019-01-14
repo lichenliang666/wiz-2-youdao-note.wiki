@@ -16,5 +16,9 @@
 
 ## 相关工具
 
-[Create GUIDs online](https://www.guidgen.com/)
+[Vue.js 官方文档](https://cn.vuejs.org/v2/guide/) 
+
+[ElementUI文档](http://element-cn.eleme.io/#/zh-CN/component/quickstart) 
+
+[GUID在线生成](https://www.guidgen.com/)
 
